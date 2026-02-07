@@ -1,0 +1,146 @@
+2026-02-07 11:24:35.362 -05:00 [INF] Now listening on: http://localhost:5297
+2026-02-07 11:24:35.435 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-07 11:24:35.438 -05:00 [INF] Hosting environment: Development
+2026-02-07 11:24:35.440 -05:00 [INF] Content root path: C:\Users\14383\Desktop\Logging-Aspdotnet\LoggingAPI
+2026-02-07 11:25:02.644 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5297/ - null null
+2026-02-07 11:25:02.768 -05:00 [INF] Executing endpoint 'HTTP: GET /'
+2026-02-07 11:25:02.778 -05:00 [INF] Executed endpoint 'HTTP: GET /'
+2026-02-07 11:25:02.788 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5297/ - 200 null text/plain; charset=utf-8 148.2603ms
+2026-02-07 11:25:48.896 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5297/1,2 - null null
+2026-02-07 11:25:48.902 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5297/1,2 - 404 0 null 5.9531ms
+2026-02-07 11:25:48.911 -05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5297/1,2, Response status code: 404
+2026-02-07 11:27:35.931 -05:00 [INF] Application is shutting down...
+2026-02-07 11:29:51.582 -05:00 [INF] Now listening on: http://localhost:5297
+2026-02-07 11:29:51.649 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-07 11:29:51.651 -05:00 [INF] Hosting environment: Development
+2026-02-07 11:29:51.654 -05:00 [INF] Content root path: C:\Users\14383\Desktop\Logging-Aspdotnet\LoggingAPI
+2026-02-07 11:30:03.482 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5297/ - null null
+2026-02-07 11:30:03.523 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5297/ - 404 0 null 41.4587ms
+2026-02-07 11:30:03.548 -05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5297/, Response status code: 404
+2026-02-07 11:30:29.929 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5297/ErrorHandling?nominator=5&denominator=2 - null null
+2026-02-07 11:30:29.940 -05:00 [INF] Executing endpoint 'LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI)'
+2026-02-07 11:30:30.000 -05:00 [INF] Route matched with {action = "GetDivsionResult", controller = "ErrorHandling"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetDivsionResult(Int32, Int32) on controller LoggingAPI.Controllers.ErrorHandlingController (LoggingAPI).
+2026-02-07 11:30:30.040 -05:00 [INF] Executing OkObjectResult, writing value of type 'System.Double'.
+2026-02-07 11:30:30.096 -05:00 [INF] Executed action LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI) in 88.389ms
+2026-02-07 11:30:30.098 -05:00 [INF] Executed endpoint 'LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI)'
+2026-02-07 11:30:30.101 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5297/ErrorHandling?nominator=5&denominator=2 - 200 null application/json; charset=utf-8 173.3432ms
+2026-02-07 11:30:43.775 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5297/ErrorHandling?nominator4=&denominator=2 - null null
+2026-02-07 11:30:43.780 -05:00 [INF] Executing endpoint 'LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI)'
+2026-02-07 11:30:43.782 -05:00 [INF] Route matched with {action = "GetDivsionResult", controller = "ErrorHandling"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetDivsionResult(Int32, Int32) on controller LoggingAPI.Controllers.ErrorHandlingController (LoggingAPI).
+2026-02-07 11:30:43.787 -05:00 [INF] Executing OkObjectResult, writing value of type 'System.Double'.
+2026-02-07 11:30:43.790 -05:00 [INF] Executed action LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI) in 3.4233ms
+2026-02-07 11:30:43.793 -05:00 [INF] Executed endpoint 'LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI)'
+2026-02-07 11:30:43.797 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5297/ErrorHandling?nominator4=&denominator=2 - 200 null application/json; charset=utf-8 21.6364ms
+2026-02-07 11:32:14.072 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5297/ErrorHandling?numerator4=&denominator=2 - null null
+2026-02-07 11:32:14.075 -05:00 [INF] Executing endpoint 'LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI)'
+2026-02-07 11:32:14.076 -05:00 [INF] Route matched with {action = "GetDivsionResult", controller = "ErrorHandling"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetDivsionResult(Int32, Int32) on controller LoggingAPI.Controllers.ErrorHandlingController (LoggingAPI).
+2026-02-07 11:32:14.079 -05:00 [INF] Executing OkObjectResult, writing value of type 'System.Double'.
+2026-02-07 11:32:14.081 -05:00 [INF] Executed action LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI) in 2.7398ms
+2026-02-07 11:32:14.083 -05:00 [INF] Executed endpoint 'LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI)'
+2026-02-07 11:32:14.084 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5297/ErrorHandling?numerator4=&denominator=2 - 200 null application/json; charset=utf-8 12.1177ms
+2026-02-07 11:32:19.569 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5297/ErrorHandling?numerator4=&denominator=2 - null null
+2026-02-07 11:32:19.575 -05:00 [INF] Executing endpoint 'LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI)'
+2026-02-07 11:32:19.578 -05:00 [INF] Route matched with {action = "GetDivsionResult", controller = "ErrorHandling"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetDivsionResult(Int32, Int32) on controller LoggingAPI.Controllers.ErrorHandlingController (LoggingAPI).
+2026-02-07 11:32:19.582 -05:00 [INF] Executing OkObjectResult, writing value of type 'System.Double'.
+2026-02-07 11:32:19.585 -05:00 [INF] Executed action LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI) in 3.5231ms
+2026-02-07 11:32:19.588 -05:00 [INF] Executed endpoint 'LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI)'
+2026-02-07 11:32:19.591 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5297/ErrorHandling?numerator4=&denominator=2 - 200 null application/json; charset=utf-8 22.5813ms
+2026-02-07 11:32:40.342 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5297/ErrorHandling?numerator=4&denominator=2 - null null
+2026-02-07 11:32:40.345 -05:00 [INF] Executing endpoint 'LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI)'
+2026-02-07 11:32:40.346 -05:00 [INF] Route matched with {action = "GetDivsionResult", controller = "ErrorHandling"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetDivsionResult(Int32, Int32) on controller LoggingAPI.Controllers.ErrorHandlingController (LoggingAPI).
+2026-02-07 11:32:40.351 -05:00 [INF] Executing OkObjectResult, writing value of type 'System.Double'.
+2026-02-07 11:32:40.354 -05:00 [INF] Executed action LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI) in 2.7576ms
+2026-02-07 11:32:40.356 -05:00 [INF] Executed endpoint 'LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI)'
+2026-02-07 11:32:40.360 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5297/ErrorHandling?numerator=4&denominator=2 - 200 null application/json; charset=utf-8 18.1344ms
+2026-02-07 11:33:36.274 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5297/ErrorHandling?numerator=4&denominator=0 - null null
+2026-02-07 11:33:36.277 -05:00 [INF] Executing endpoint 'LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI)'
+2026-02-07 11:33:36.278 -05:00 [INF] Route matched with {action = "GetDivsionResult", controller = "ErrorHandling"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetDivsionResult(Int32, Int32) on controller LoggingAPI.Controllers.ErrorHandlingController (LoggingAPI).
+2026-02-07 11:33:36.281 -05:00 [INF] Executing OkObjectResult, writing value of type 'System.Double'.
+2026-02-07 11:33:36.297 -05:00 [INF] Executed action LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI) in 16.3433ms
+2026-02-07 11:33:36.302 -05:00 [INF] Executed endpoint 'LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI)'
+2026-02-07 11:33:36.360 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5297/ErrorHandling?numerator=4&denominator=0 - 500 null application/json; charset=utf-8 86.1845ms
+2026-02-07 11:34:03.835 -05:00 [INF] Application is shutting down...
+2026-02-07 11:34:10.047 -05:00 [INF] Now listening on: http://localhost:5297
+2026-02-07 11:34:10.105 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-07 11:34:10.107 -05:00 [INF] Hosting environment: Development
+2026-02-07 11:34:10.109 -05:00 [INF] Content root path: C:\Users\14383\Desktop\Logging-Aspdotnet\LoggingAPI
+2026-02-07 11:34:12.855 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5297/ErrorHandling?numerator=4&denominator=0 - null null
+2026-02-07 11:34:12.883 -05:00 [INF] Executing endpoint 'LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI)'
+2026-02-07 11:34:12.916 -05:00 [INF] Route matched with {action = "GetDivsionResult", controller = "ErrorHandling"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetDivsionResult(Int32, Int32) on controller LoggingAPI.Controllers.ErrorHandlingController (LoggingAPI).
+2026-02-07 11:34:12.944 -05:00 [INF] Executing OkObjectResult, writing value of type 'System.Double'.
+2026-02-07 11:34:12.984 -05:00 [INF] Executed action LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI) in 61.47ms
+2026-02-07 11:34:12.999 -05:00 [INF] Executed endpoint 'LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI)'
+2026-02-07 11:34:13.013 -05:00 [ERR] An unhandled exception has occurred while executing the request.
+System.ArgumentException: .NET number values such as positive and negative infinity cannot be written as valid JSON. To make it work when using 'JsonSerializer', consider specifying 'JsonNumberHandling.AllowNamedFloatingPointLiterals' (see https://learn.microsoft.com/dotnet/api/system.text.json.serialization.jsonnumberhandling).
+   at System.Text.Json.ThrowHelper.ThrowArgumentException_ValueNotSupported()
+   at System.Text.Json.Utf8JsonWriter.WriteNumberValue(Double value)
+   at System.Text.Json.Serialization.Converters.DoubleConverter.WriteNumberWithCustomHandling(Utf8JsonWriter writer, Double value, JsonNumberHandling handling)
+   at System.Text.Json.Serialization.JsonConverter`1.TryWrite(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.JsonConverter`1.WriteCore(Utf8JsonWriter writer, T& value, JsonSerializerOptions options, WriteStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(PipeWriter pipeWriter, T rootValue, Int32 flushThreshold, CancellationToken cancellationToken, Object rootValueBoxed)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(PipeWriter pipeWriter, T rootValue, Int32 flushThreshold, CancellationToken cancellationToken, Object rootValueBoxed)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(PipeWriter pipeWriter, T rootValue, Int32 flushThreshold, CancellationToken cancellationToken, Object rootValueBoxed)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter.WriteResponseBodyAsync(OutputFormatterWriteContext context, Encoding selectedEncoding)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResultFilterAsync>g__Awaited|30_0[TFilter,TFilterAsync](ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-02-07 11:34:13.077 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5297/ErrorHandling?numerator=4&denominator=0 - 500 null text/html; charset=utf-8 224.8125ms
+2026-02-07 11:39:33.286 -05:00 [INF] Application is shutting down...
+2026-02-07 11:39:42.386 -05:00 [INF] Now listening on: http://localhost:5297
+2026-02-07 11:39:42.481 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-07 11:39:42.483 -05:00 [INF] Hosting environment: Development
+2026-02-07 11:39:42.484 -05:00 [INF] Content root path: C:\Users\14383\Desktop\Logging-Aspdotnet\LoggingAPI
+2026-02-07 11:39:46.259 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5297/ErrorHandling?numerator=4&denominator=0 - null null
+2026-02-07 11:39:46.296 -05:00 [INF] Executing endpoint 'LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI)'
+2026-02-07 11:39:46.354 -05:00 [INF] Route matched with {action = "GetDivsionResult", controller = "ErrorHandling"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetDivsionResult(Int32, Int32) on controller LoggingAPI.Controllers.ErrorHandlingController (LoggingAPI).
+2026-02-07 11:39:46.395 -05:00 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-02-07 11:39:46.406 -05:00 [INF] Executed action LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI) in 44.3578ms
+2026-02-07 11:39:46.423 -05:00 [INF] Executed endpoint 'LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI)'
+2026-02-07 11:39:46.428 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5297/ErrorHandling?numerator=4&denominator=0 - 500 null text/plain; charset=utf-8 171.1465ms
+2026-02-07 12:17:16.565 -05:00 [INF] Application is shutting down...
+2026-02-07 12:17:27.489 -05:00 [INF] Now listening on: http://localhost:5297
+2026-02-07 12:17:27.557 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-07 12:17:27.560 -05:00 [INF] Hosting environment: Development
+2026-02-07 12:17:27.562 -05:00 [INF] Content root path: C:\Users\14383\Desktop\Logging-Aspdotnet\LoggingAPI
+2026-02-07 12:17:29.984 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5297/ - null null
+2026-02-07 12:17:30.045 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5297/ - 404 0 null 65.3237ms
+2026-02-07 12:17:30.103 -05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5297/, Response status code: 404
+2026-02-07 12:17:40.794 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5297/ErrorHandling?numerator=4&denominator=0 - null null
+2026-02-07 12:17:40.800 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5297/ErrorHandling?numerator=4&denominator=0 - 404 0 null 6.6269ms
+2026-02-07 12:17:40.807 -05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5297/ErrorHandling, Response status code: 404
+2026-02-07 12:17:47.226 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5297/pai/ErrorHandling?numerator=4&denominator=0 - null null
+2026-02-07 12:17:47.230 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5297/pai/ErrorHandling?numerator=4&denominator=0 - 404 0 null 4.2093ms
+2026-02-07 12:17:47.237 -05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5297/pai/ErrorHandling, Response status code: 404
+2026-02-07 12:17:51.766 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5297/api/ErrorHandling?numerator=4&denominator=0 - null null
+2026-02-07 12:17:51.771 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5297/api/ErrorHandling?numerator=4&denominator=0 - 404 0 null 5.1342ms
+2026-02-07 12:17:51.777 -05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5297/api/ErrorHandling, Response status code: 404
+2026-02-07 12:18:25.787 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5297/api/division?numerator=4&denominator=0 - null null
+2026-02-07 12:18:25.791 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5297/api/division?numerator=4&denominator=0 - 404 0 null 3.7834ms
+2026-02-07 12:18:25.796 -05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5297/api/division, Response status code: 404
+2026-02-07 12:19:51.331 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5297/ErrorHandling/divison?numerator=4&denominator=0 - null null
+2026-02-07 12:19:51.337 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5297/ErrorHandling/divison?numerator=4&denominator=0 - 404 0 null 5.4397ms
+2026-02-07 12:19:51.346 -05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5297/ErrorHandling/divison, Response status code: 404
+2026-02-07 12:19:54.382 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5297/api/ErrorHandling/division?numerator=10&denominator=2 - null null
+2026-02-07 12:19:54.389 -05:00 [INF] Executing endpoint 'LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI)'
+2026-02-07 12:19:54.461 -05:00 [INF] Route matched with {action = "GetDivsionResult", controller = "ErrorHandling"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetDivsionResult(Int32, Int32) on controller LoggingAPI.Controllers.ErrorHandlingController (LoggingAPI).
+2026-02-07 12:19:54.511 -05:00 [INF] Executing OkObjectResult, writing value of type 'System.Int32'.
+2026-02-07 12:19:54.594 -05:00 [INF] Executed action LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI) in 124.6854ms
+2026-02-07 12:19:54.597 -05:00 [INF] Executed endpoint 'LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI)'
+2026-02-07 12:19:54.599 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5297/api/ErrorHandling/division?numerator=10&denominator=2 - 200 null application/json; charset=utf-8 217.058ms
+2026-02-07 12:20:30.619 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5297/api/ErrorHandling/division?numerator=4&denominator=0 - null null
+2026-02-07 12:20:30.623 -05:00 [INF] Executing endpoint 'LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI)'
+2026-02-07 12:20:30.625 -05:00 [INF] Route matched with {action = "GetDivsionResult", controller = "ErrorHandling"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetDivsionResult(Int32, Int32) on controller LoggingAPI.Controllers.ErrorHandlingController (LoggingAPI).
+2026-02-07 12:20:30.633 -05:00 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-02-07 12:20:30.637 -05:00 [INF] Executed action LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI) in 7.6037ms
+2026-02-07 12:20:30.641 -05:00 [INF] Executed endpoint 'LoggingAPI.Controllers.ErrorHandlingController.GetDivsionResult (LoggingAPI)'
+2026-02-07 12:20:30.643 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5297/api/ErrorHandling/division?numerator=4&denominator=0 - 500 null text/plain; charset=utf-8 23.6131ms
+2026-02-07 12:25:01.536 -05:00 [INF] Application is shutting down...
